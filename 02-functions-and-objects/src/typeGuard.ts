@@ -141,6 +141,3 @@ console.log(orderNew({
     price: 30
 }))
 
-function isStringArray(ar: unknown): arr is string[]{
-    
-}
