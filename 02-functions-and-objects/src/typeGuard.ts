@@ -119,9 +119,28 @@ function orderNew(order: Drink) {
     }
 }
 
+// still even here we are doing type narrowing 
+function brew(order : chaiOrder | coffeeOrder){
+    if("coffee" in order){
+        console.log("This is coffee")
+    }
+    return console.log("not avaiable")
+}
+
+brew( {
+    type: "chai",
+    name: "chai",
+    quantity: 2,
+    price: 10,
+})
+
 console.log(orderNew({
     type: "chai",
     name: "Masala Chai",
     quantity: 3,
     price: 30
 }))
+
+function isStringArray(ar: unknown): arr is string[]{
+    
+}
