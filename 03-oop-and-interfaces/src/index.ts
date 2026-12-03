@@ -54,3 +54,16 @@ class Book {
 
 const newBook = new Book()
 newBook.getValues("Bees minite phely", "aroob", 3000)
+
+class User {
+    fullname : string
+    email : string
+    constructor (name:string, email:string){
+        this.fullname = name;
+        this.email = email 
+
+        console.log(`name : ${this.fullname}, email : ${this.email}`)
+    }
+}
+
+const user = new User("arooba zaman", "zamanarooba@gmail.com")
