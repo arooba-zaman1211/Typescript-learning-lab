@@ -41,6 +41,7 @@ class respnseType implements Response{
 
 ///// oop practice exercises /////////
 
+///// First exercise
 class Book {
 
     constructor(){
@@ -55,6 +56,8 @@ class Book {
 const newBook = new Book()
 newBook.getValues("Bees minite phely", "aroob", 3000)
 
+///// Second exercise
+
 class User {
     fullname : string
     email : string
@@ -67,3 +70,43 @@ class User {
 }
 
 const user = new User("arooba zaman", "zamanarooba@gmail.com")
+
+///// Third exercise
+
+class BankAccount {
+
+    private balance:number = 0 
+    
+    constractor (){
+        
+    }
+
+    add(num: number){
+        this.balance += num
+    }
+
+    withdraw(num: number){
+        if(num <= this.balance){
+            this.balance -= num
+            console.log(` Your remaining balance : ${this.balance}`)
+        }
+        else if(num > this.balance) {
+            console.log(" Insufficient balance")
+        }
+    }
+    
+    getBalance(){
+        if(this.balance>0){
+            console.log(` Your balance is : ${this.balance}`)
+        }
+        else{
+            console.log(` You'r balance is 0`)
+        }
+    }
+
+}
+
+const balance = new BankAccount()
+balance.add(5);
+balance.withdraw(9);
+
