@@ -21,7 +21,7 @@ const s:Shop = {id : 1, name :"Chai"}
 // interfaces for shaping not adding data
 
 interface DiscountCalculator{
-    (price : number): number // the additonal number is expected return type
+    (price : number): number // the additonal number is expected as return type
 }
 
 const apply50: DiscountCalculator = (p) => p*0.5
