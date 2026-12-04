@@ -49,3 +49,24 @@ try {
 // also assertion
 const data:string = "hello world"
 const strData:string = data as string
+
+// never 
+type Role = "admin" | "user"
+
+// void means i dont care what i return
+function redirectBasedOnRole( role:Role) : void{
+    if ( role === "admin"){
+        console.log("redirecting to admin page")
+        return
+    }
+    if ( role === "user"){
+        console.log("redirecting to user page")
+        return
+    }
+    role;
+}
+
+// like server which never ends
+function neverReturn():never{
+    while(true){}
+}
