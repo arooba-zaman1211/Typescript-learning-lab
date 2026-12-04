@@ -86,5 +86,6 @@ const enum Sugars {
 
 const s = Sugars.HIGH
 
+// tuple is array and we can eventually push values in it 
 let t: [string, number ] = ["chai", 10]
 t.push("extra")
