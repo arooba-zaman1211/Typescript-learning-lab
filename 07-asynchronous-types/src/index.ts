@@ -47,4 +47,56 @@ const fetchdata2 = async () => {
     }
 };
 
-fetchdata2();
+fetchdata2(); 
+
+// Call-back function
+
+function processUser(
+    name:string,
+    callback:(message: string)=> void 
+){
+    console.log(`Welcome ${name}`)
+}
+
+processUser( "Arooba", (message)=>{
+    console.log("called")
+})
+
+// Promises
+
+function getUser():Promise<string>{
+    return Promise.resolve("Ali")
+}
+console.log(getUser())
+
+// Promise that resolves into object
+
+type User ={
+    id:string,
+    name: number
+}
+
+function fetchUser(): Promise<User> {
+    return Promise.resolve({
+        id: "1",
+        name: 263
+    });
+}
+
+// await and async
+
+async function getuser():Promise<User>{
+    try{
+        const result = await fetchUser()
+        return result
+    } catch(error:unknown){
+        if(error instanceof Error){
+            console.log(error)
+        }
+        throw error
+    }
+}
+
+const results = await Promise.allSettled([
+    getUser()
+]);
